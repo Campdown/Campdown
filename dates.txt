@@ -4,6 +4,9 @@ March 28, 2026 19:00:00 GMT+0100
 Sommercamp 
 July 25, 2026 19:00:00 GMT+0100
 #e14521
+Nyttårscamp
+December 28, 2026 11:00:00 GMT+0100
+#e14521
 -
 Påskestevnet
 April 4, 2026 11:00:00 GMT+0100
